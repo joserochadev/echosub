@@ -3,7 +3,7 @@ from pathlib import Path
 
 from moviepy import VideoFileClip
 
-from ..model.video import Video
+from ..models.video import Video
 
 
 class ExtractAudioService:

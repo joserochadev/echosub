@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from model.video import Video
+from models.video import Video
 
 from ..extract_audio_service import ExtractAudioService
 

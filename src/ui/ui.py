@@ -6,7 +6,7 @@ from tkinter import filedialog, messagebox
 
 import customtkinter as ctk
 
-from ..model.video import Video
+from ..models.video import Video
 from ..services.extract_audio_service import ExtractAudioService
 from ..services.generate_subtitle_service import GenerateSubtitleService
 from ..services.load_video_file_service import LoadVideoFileService
